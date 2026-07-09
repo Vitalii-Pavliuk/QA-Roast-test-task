@@ -1,0 +1,50 @@
+.header {
+  border-bottom: 1px solid var(--slate-200);
+  background: var(--white);
+}
+
+.nav {
+  margin: 0 auto;
+  max-width: 56rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+}
+
+.brand {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--slate-900);
+}
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.navLink {
+  color: var(--slate-600);
+}
+
+.navLink:hover {
+  color: var(--slate-900);
+}
+
+.navCta {
+  border-radius: var(--radius-md);
+  background: var(--indigo-600);
+  padding: 0.5rem 0.75rem;
+  color: var(--white);
+}
+
+.navCta:hover {
+  background: var(--indigo-700);
+}
+
+.content {
+  flex: 1;
+}

@@ -1,0 +1,132 @@
+.container {
+  margin: 0 auto;
+  max-width: 56rem;
+  padding: 1.5rem;
+}
+
+.header {
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.title {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: var(--slate-900);
+}
+
+.newButton {
+  border-radius: var(--radius-md);
+  background: var(--indigo-600);
+  padding: 0.5rem 1rem;
+  color: var(--white);
+}
+
+.newButton:hover {
+  background: var(--indigo-700);
+}
+
+.errorBox {
+  margin-bottom: 1.5rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--red-300);
+  background: var(--red-50);
+  padding: 1rem;
+  color: var(--red-700);
+}
+
+.retryButton {
+  font-weight: 600;
+  text-decoration: underline;
+  background: none;
+  border: none;
+  color: inherit;
+  padding: 0;
+}
+
+.status {
+  padding: 2rem 0;
+  text-align: center;
+  color: var(--slate-500);
+}
+
+.emptyBox {
+  border-radius: var(--radius-lg);
+  border: 1px dashed var(--slate-300);
+  background: var(--white);
+  padding: 3rem 0;
+  text-align: center;
+}
+
+.emptyText {
+  color: var(--slate-500);
+}
+
+.inlineLink {
+  font-weight: 500;
+  color: var(--indigo-600);
+}
+
+.inlineLink:hover {
+  text-decoration: underline;
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--slate-200);
+  background: var(--white);
+  padding: 1rem;
+  transition: box-shadow 0.15s ease;
+}
+
+.card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.cardLink {
+  flex: 1;
+}
+
+.cardTitle {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--slate-900);
+}
+
+.cardLink:hover .cardTitle {
+  color: var(--indigo-600);
+}
+
+.cardMeta {
+  font-size: 0.875rem;
+  color: var(--slate-500);
+}
+
+.deleteButton {
+  margin-left: 1rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--red-200);
+  background: var(--white);
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--red-600);
+}
+
+.deleteButton:hover {
+  background: var(--red-50);
+}
+
+.deleteButton:disabled {
+  opacity: 0.5;
+}

@@ -1,0 +1,135 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--slate-200);
+  background: var(--white);
+  padding: 1rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.questionTitle {
+  font-weight: 600;
+  color: var(--slate-800);
+}
+
+.removeButton {
+  border: none;
+  background: none;
+  border-radius: var(--radius-sm);
+  padding: 0.25rem 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--red-600);
+}
+
+.removeButton:hover:not(:disabled) {
+  background: var(--red-50);
+}
+
+.removeButton:disabled {
+  color: var(--slate-300);
+  cursor: not-allowed;
+}
+
+.label {
+  margin-bottom: 0.25rem;
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--slate-700);
+}
+
+.control {
+  width: 100%;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--slate-300);
+  padding: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.control:focus {
+  outline: none;
+  border-color: var(--indigo-500);
+  box-shadow: 0 0 0 1px var(--indigo-500);
+}
+
+.error {
+  margin-top: 0.25rem;
+  font-size: 0.875rem;
+  color: var(--red-600);
+}
+
+.radioGroup {
+  display: flex;
+  gap: 1rem;
+}
+
+.radioLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  text-transform: capitalize;
+}
+
+.tickbox {
+  height: 1rem;
+  width: 1rem;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.optionRow {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.optionInput {
+  composes: control;
+  flex: 1;
+}
+
+.removeOptionButton {
+  border: none;
+  background: none;
+  border-radius: var(--radius-sm);
+  padding: 0.25rem 0.5rem;
+  font-size: 0.875rem;
+  color: var(--red-600);
+}
+
+.removeOptionButton:hover:not(:disabled) {
+  background: var(--red-50);
+}
+
+.removeOptionButton:disabled {
+  color: var(--slate-300);
+  cursor: not-allowed;
+}
+
+.addOptionButton {
+  align-self: flex-start;
+  border: none;
+  background: none;
+  padding: 0;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--indigo-600);
+}
+
+.addOptionButton:hover {
+  color: var(--indigo-800);
+}

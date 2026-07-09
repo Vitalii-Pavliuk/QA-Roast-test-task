@@ -1,0 +1,123 @@
+.container {
+  margin: 0 auto;
+  max-width: 56rem;
+  padding: 1.5rem;
+}
+
+.containerCenter {
+  margin: 0 auto;
+  max-width: 56rem;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.status {
+  padding: 3rem 0;
+  text-align: center;
+  color: var(--slate-500);
+}
+
+.errorText {
+  padding: 2rem 0;
+  color: var(--red-600);
+}
+
+.backLink {
+  display: inline-block;
+  margin-bottom: 1rem;
+  font-weight: 500;
+  color: var(--indigo-600);
+}
+
+.backLink:hover {
+  text-decoration: underline;
+}
+
+.title {
+  margin-bottom: 0.25rem;
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: var(--slate-900);
+}
+
+.meta {
+  margin-bottom: 1.5rem;
+  color: var(--slate-500);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.card {
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--slate-200);
+  background: var(--white);
+  padding: 1rem;
+}
+
+.cardHeader {
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.questionText {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--slate-900);
+}
+
+.typeBadge {
+  white-space: nowrap;
+  border-radius: var(--radius-sm);
+  background: var(--indigo-100);
+  padding: 0.25rem 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--indigo-800);
+}
+
+.optionList {
+  margin: 0.75rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.optionItem {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.checkbox {
+  height: 1rem;
+  width: 1rem;
+}
+
+.optionCorrect {
+  font-weight: 500;
+  color: var(--green-700);
+}
+
+.optionText {
+  color: var(--slate-700);
+}
+
+.answer {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--green-700);
+}
+
+.answerValue {
+  text-transform: capitalize;
+}

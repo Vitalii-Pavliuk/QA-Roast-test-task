@@ -1,0 +1,7 @@
+.heading {
+  padding-top: 2rem;
+  text-align: center;
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: var(--slate-900);
+}

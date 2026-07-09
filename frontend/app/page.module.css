@@ -1,0 +1,53 @@
+.hero {
+  display: flex;
+  min-height: 70vh;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0 1.5rem;
+  text-align: center;
+}
+
+.title {
+  margin-bottom: 1rem;
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: var(--slate-900);
+}
+
+.subtitle {
+  margin-bottom: 2rem;
+  max-width: 28rem;
+  font-size: 1.125rem;
+  color: var(--slate-600);
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.primary {
+  border-radius: var(--radius-lg);
+  background: var(--indigo-600);
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  color: var(--white);
+}
+
+.primary:hover {
+  background: var(--indigo-700);
+}
+
+.secondary {
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--slate-300);
+  background: var(--white);
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  color: var(--slate-700);
+}
+
+.secondary:hover {
+  background: var(--slate-50);
+}
